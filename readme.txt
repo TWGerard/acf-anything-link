@@ -1,8 +1,8 @@
 === Advanced Custom Fields: Anything Link Field ===
-Contributors: Tyler Gerard
+Contributors: Tyler Gerard, Joe C
 Tags:
 Requires at least: 3.6.0
-Tested up to: 4.9.0
+Tested up to: 6.4.2
 Stable tag: trunk
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
@@ -30,3 +30,6 @@ This ACF field type is compatible with:
 
 = 1.0.0 =
 * Initial Release.
+
+= 1.2 =
+* Updated to work with newer versions of ACF.

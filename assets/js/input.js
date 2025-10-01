@@ -11,18 +11,13 @@
 	*  @return	n/a
 	*/
 
-  acf.fields.anything_link = acf.fields.select.extend({
+	var Field = acf.models.SelectField.extend({
 
-    type: 'anything_link'
+		type: 'anything_link'
 
-  });
+	});
 
-
-	// function initialize_field( $field ) {
-
-		//$field.doStuff();
-
-	// }
+	acf.registerFieldType( Field );
 
 
 	if( typeof acf.add_action !== 'undefined' ) {
