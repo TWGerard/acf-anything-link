@@ -12,13 +12,14 @@ if ( ! class_exists( 'tg_acf_field_anything_link' ) ) :
 
 	class tg_acf_field_anything_link extends acf_field_page_link {
 
+		private array $settings;
 
 		function __construct( $settings ) {
 			parent::__construct();
 			$this->settings = $settings;
 		}
 
-		function initialize() {
+		function initialize() : void {
 			// vars
 			$this->name     = 'anything_link';
 			$this->label    = __( "Anything Link", 'acf' );

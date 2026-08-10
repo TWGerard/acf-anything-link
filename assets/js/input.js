@@ -25,7 +25,7 @@
 		/*
 		*  ready & append (ACF5)
 		*
-		*  These two events are called when a field element is ready for initizliation.
+		*  These two events are called when a field element is ready for initialization.
 		*  - ready: on page load similar to $(document).ready()
 		*  - append: on new DOM elements appended via repeater field or other AJAX calls
 		*
@@ -42,7 +42,7 @@
 		/*
 		*  acf/setup_fields (ACF4)
 		*
-		*  These single event is called when a field element is ready for initizliation.
+		*  These single event is called when a field element is ready for initialization.
 		*
 		*  @param	event		an event object. This can be ignored
 		*  @param	element		An element which contains the new HTML

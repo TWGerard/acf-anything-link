@@ -33,3 +33,6 @@ This ACF field type is compatible with:
 
 = 1.2 =
 * Updated to work with newer versions of ACF.
+
+= 1.3 =
+* Updated to work with PHP 8.2

@@ -4,7 +4,7 @@
 Plugin Name: Advanced Custom Fields: Anything Link
 Plugin URI: https://github.com/TWGerard/acf-anything-link
 Description: A custom field for ACF to allow the selection of category archive pages as well as individual posts.
-Version: 1.2
+Version: 1.3
 Author: Tyler Gerard (with updates by Joe C)
 Author URI: http://tylergerard.com
 License: GPLv2 or later
