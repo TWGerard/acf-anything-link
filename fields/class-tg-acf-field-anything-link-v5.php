@@ -38,7 +38,7 @@ if ( ! class_exists( 'tg_acf_field_anything_link' ) ) :
 		}
 
 
-		function input_admin_enqueue_scripts() {
+		function input_admin_enqueue_scripts() : void {
 			$url     = $this->settings[ 'url' ];
 			$version = $this->settings[ 'version' ];
 
@@ -52,7 +52,7 @@ if ( ! class_exists( 'tg_acf_field_anything_link' ) ) :
 		}
 
 
-		function ajax_query() {
+		function ajax_query() : void {
 
 			// validate
 			$nonce = acf_request_arg( 'nonce', '' );
@@ -309,7 +309,7 @@ if ( ! class_exists( 'tg_acf_field_anything_link' ) ) :
 		 * @return mixed $output The modified value
 		 *
 		 */
-		function format_value( $value, $post_id, $field ) {
+		function format_value( $value, $post_id, $field ) : mixed {
 
 			if ( empty( $value ) ) {
 				return $value;
@@ -318,7 +318,7 @@ if ( ! class_exists( 'tg_acf_field_anything_link' ) ) :
 			$output = null;
 
 			// If the value starts with a [ then it's a term (category/tag) or a post type main archive page
-			if ( strpos( $value, '[' ) === 0 ) {
+			if ( str_starts_with( $value, '[' ) ) {
 
 				preg_match( '~\[([a-z]+):(.+)\]~', $value, $matches );
 

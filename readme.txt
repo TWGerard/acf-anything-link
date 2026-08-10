@@ -16,8 +16,7 @@ Extends the Page Link field so that it can optionally include term archives
 = Compatibility =
 
 This ACF field type is compatible with:
-* ACF 5
-* ACF 4
+* ACF 5 and above
 
 == Installation ==
 
@@ -36,3 +35,6 @@ This ACF field type is compatible with:
 
 = 1.3 =
 * Updated to work with PHP 8.2
+
+= 1.4 =
+* Removed old ACF 4 code, along with some other redundant code.
